@@ -1,0 +1,11 @@
+blog: https://www.youtube.com/watch?v=Zq5fmkH0T78&t=1058s
+dashboard real-time: https://polygon.io/
+video: https://www.youtube.com/watch?v=honnJp7-cCU&t=222s
+social: https://www.youtube.com/watch?v=_W3R2VwRyF4
+
+
+portfolio: 
+https://www.me.toinfinite.dev/
+https://nemanja.works/
+https://www.mdranju.xyz/
+https://github.com/emmabostian/developer-portfolios?tab=readme-ov-file
